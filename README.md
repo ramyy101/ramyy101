@@ -15,7 +15,7 @@ I’m a Software Engineer specializing in mobile and full-stack development. My 
 
 ## Tech Stack
 
-- **Mobile** — Flutter, Dart, Kotlin, BLoC/Cubit, GoRouter, Dio
+- **Mobile** — Flutter, Dart, BLoC/Cubit, GoRouter, Dio
 - **Frontend** — React, Angular, JavaScript, TypeScript, HTML5, CSS3
 - **Backend** — C#, ASP.NET Core, Entity Framework Core, REST APIs, JWT, SOAP
 - **Databases & Cloud** — SQL Server, MySQL, Firebase, Cloud Firestore
