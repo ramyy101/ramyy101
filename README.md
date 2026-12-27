@@ -3,7 +3,7 @@
 **Software Engineer · Mobile & Full-Stack Development**  
 Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/ramy-elshennawy-2baba9335/)
 
-I build mobile and web applications, from the screens people use to the APIs and databases behind them. I design REST APIs, implement role-based access control and write integration tests for workflows such as submitting applications and reviewing candidates.
+I’m a Software Engineer specializing in mobile and full-stack development. My experience spans cross-platform and native mobile applications, modern web development, RESTful APIs, and database design. I focus on clean architecture, maintainable code, and building intuitive user experiences.
 
 ## Selected work
 
