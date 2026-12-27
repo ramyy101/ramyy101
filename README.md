@@ -13,11 +13,14 @@ I’m a Software Engineer specializing in mobile and full-stack development. My 
 | [JobFinder](https://github.com/ramyy101/JobFinder) | Employers post openings and review applicants. Role and ownership checks control who can change a listing or an application. | Angular, ASP.NET Core, SQL Server |
 | [StudyGuard](https://github.com/ramyy101/StudyGuard) | Helps invigilators check attendance and review flagged activity offline. A person makes the final decision. | Python, OpenCV, YOLOv8, MySQL |
 
-## Tools I work with
+## Tech Stack
 
-- **Mobile** — Flutter, Dart, Kotlin
-- **Web** — React, Angular, TypeScript, JavaScript
-- **Backend and data** — C#, ASP.NET Core, Entity Framework Core, SQL Server, MySQL, Firebase Authentication
-- **Computer vision** — Python, OpenCV, YOLOv8
+- **Mobile** — Flutter, Dart, Kotlin, BLoC/Cubit, GoRouter, Dio
+- **Frontend** — React, Angular, JavaScript, TypeScript, HTML5, CSS3
+- **Backend** — C#, ASP.NET Core, Entity Framework Core, REST APIs, JWT, SOAP
+- **Databases & Cloud** — SQL Server, MySQL, Firebase, Cloud Firestore
+- **AI & Computer Vision** — Python, OpenCV, YOLOv8, InsightFace
+- **Game Development** — Unity, C#
+- **Developer Tools** — Git, Visual Studio, Android Studio, Swagger, IIS
 
 I’m open to mobile, backend and full-stack engineering roles in Cairo and Giza. [Get in touch on LinkedIn](https://www.linkedin.com/in/ramy-elshennawy-2baba9335).
