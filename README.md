@@ -3,20 +3,19 @@
 **Software Engineer · Mobile & Full-Stack Development**  
 Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/ramy-elshennawy-2baba9335/)
 
-I build mobile and web applications, from the screens people use to the APIs and databases behind them. I studied Computer Science at Future University in Egypt, where my graduation team worked on offline computer vision for exam halls.
+I build mobile and web applications. I enjoy working across the stack because it lets me follow a feature from the first interaction on screen to the way the data is stored and retrieved.
 
-## Selected work
+I pay particular attention to the moments when a user might be unsure what happened. Did the application go through? Can I try again without submitting it twice? Questions like these shape how I design interfaces, write APIs and test the two together.
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Hirevo](https://github.com/ramyy101/Hirevo) | Candidates can save jobs, attach a PDF résumé and track applications from their phones. | Flutter, Firebase Auth, ASP.NET Core |
-| [JobFinder](https://github.com/ramyy101/JobFinder) | Employers post openings and review applicants. Role and ownership checks control who can change a listing or an application. | Angular, ASP.NET Core, SQL Server |
-| [StudyGuard](https://github.com/ramyy101/StudyGuard) | Helps invigilators check attendance and review flagged activity offline. A person makes the final decision. | Python, OpenCV, YOLOv8, MySQL |
+My work spans Flutter and native Android development, web interfaces with React and Angular, and backend services with ASP.NET Core. I’m especially interested in API design, access control and keeping code easy to change as a product grows.
 
-## Tools I work with
+## Technologies I use
 
-- **Mobile** — Flutter, Dart, Kotlin, Jetpack Compose
-- **Web** — React, Angular, TypeScript, JavaScript
-- **Backend and data** — C#, ASP.NET Core, Entity Framework Core, SQL Server, MySQL, Firebase
+| Area | Languages and tools |
+| --- | --- |
+| Mobile | Flutter, Dart, Kotlin, Jetpack Compose |
+| Web | React, Angular, TypeScript, JavaScript |
+| Backend | C#, ASP.NET Core, Entity Framework Core |
+| Data | SQL Server, MySQL, Firebase |
 
-I’m open to mobile, backend and full-stack engineering roles in Cairo and Giza. [Get in touch on LinkedIn](https://www.linkedin.com/in/ramy-elshennawy-2baba9335/).
+I’m open to **mobile, backend and full-stack engineering roles** in Cairo and Giza.
