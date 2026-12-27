@@ -15,8 +15,8 @@ I’m a Software Engineer specializing in mobile and full-stack development. My 
 
 ## Tools I work with
 
-- **Mobile** — Flutter, Dart
-- **Web** — Angular, TypeScript
+- **Mobile** — Flutter, Dart, Kotlin
+- **Web** — React, Angular, TypeScript, JavaScript
 - **Backend and data** — C#, ASP.NET Core, Entity Framework Core, SQL Server, MySQL, Firebase Authentication
 - **Computer vision** — Python, OpenCV, YOLOv8
 
